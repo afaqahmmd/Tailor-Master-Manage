@@ -9,7 +9,7 @@ import { Stack, useRouter, useLocalSearchParams } from "expo-router";
 import { useColors } from "@/hooks/useColors";
 import { useStore } from "@/store/useStore";
 import { FormInput } from "@/components/FormInput";
-import { KeyboardAwareScrollViewCompat } from "react-native-keyboard-controller";
+import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 import * as Haptics from "expo-haptics";
 import { Order } from "@/types";
 
@@ -65,7 +65,7 @@ export default function AddOrderScreen() {
   return (
     <>
       <Stack.Screen options={{ title: `New Order — ${customer.name}` }} />
-      <KeyboardAwareScrollViewCompat
+      <KeyboardAwareScrollView
         style={[styles.container, { backgroundColor: colors.background }]}
         contentContainerStyle={styles.content}
         bottomOffset={20}
@@ -133,7 +133,7 @@ export default function AddOrderScreen() {
             Create Order
           </Text>
         </TouchableOpacity>
-      </KeyboardAwareScrollViewCompat>
+      </KeyboardAwareScrollView>
     </>
   );
 }

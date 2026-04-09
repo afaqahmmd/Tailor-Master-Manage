@@ -10,7 +10,7 @@ import { useColors } from "@/hooks/useColors";
 import { useStore } from "@/store/useStore";
 import { MEASUREMENT_FIELDS } from "@/types";
 import { FormInput } from "@/components/FormInput";
-import { KeyboardAwareScrollViewCompat } from "react-native-keyboard-controller";
+import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 import * as Haptics from "expo-haptics";
 
 export default function MeasurementsScreen() {
@@ -46,7 +46,7 @@ export default function MeasurementsScreen() {
   return (
     <>
       <Stack.Screen options={{ title: `${customer.name} — Measurements` }} />
-      <KeyboardAwareScrollViewCompat
+      <KeyboardAwareScrollView
         style={[styles.container, { backgroundColor: colors.background }]}
         contentContainerStyle={styles.content}
         bottomOffset={20}
@@ -77,7 +77,7 @@ export default function MeasurementsScreen() {
             Save Measurements
           </Text>
         </TouchableOpacity>
-      </KeyboardAwareScrollViewCompat>
+      </KeyboardAwareScrollView>
     </>
   );
 }
