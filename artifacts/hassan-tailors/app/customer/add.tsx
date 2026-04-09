@@ -11,7 +11,7 @@ import { Stack, useRouter } from "expo-router";
 import { useColors } from "@/hooks/useColors";
 import { useStore } from "@/store/useStore";
 import { FormInput } from "@/components/FormInput";
-import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
+import { KeyboardAwareScrollViewCompat } from "react-native-keyboard-controller";
 import * as Haptics from "expo-haptics";
 
 export default function AddCustomerScreen() {
@@ -44,7 +44,7 @@ export default function AddCustomerScreen() {
   return (
     <>
       <Stack.Screen options={{ title: "Add Customer" }} />
-      <KeyboardAwareScrollView
+      <KeyboardAwareScrollViewCompat
         style={[styles.container, { backgroundColor: colors.background }]}
         contentContainerStyle={styles.content}
         bottomOffset={20}
@@ -120,7 +120,7 @@ export default function AddCustomerScreen() {
             Save Customer
           </Text>
         </TouchableOpacity>
-      </KeyboardAwareScrollView>
+      </KeyboardAwareScrollViewCompat>
     </>
   );
 }
